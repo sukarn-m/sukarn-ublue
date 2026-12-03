@@ -24,7 +24,6 @@ modules:
         - framework-laptop-kmod-common
         - fuse-encfs
         - git-credential-libsecret
-        - glow
         - gnome-shell-extension-dash-to-dock
         - gnome-shell-extension-logo-menu
         - gnome-shell-extension-search-light

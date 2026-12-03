@@ -17,6 +17,7 @@ modules:
         - du-dust # disk usage analyzer (bin: dust)
         - eza # ls replacement
         - fastfetch # system info fetcher
+        - glow # render Markdown in the terminal
         - neovim # text editor (bin: nvim)
         - nethogs # per-process network monitor
         - nodejs22 # JavaScript runtime (provides node; Fedora has no plain 'nodejs' on F44)
