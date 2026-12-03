@@ -12,6 +12,7 @@ modules:
         - aria2 # download utility
         - bat # cat clone with syntax highlighting
         - btop # system resource monitor
+        - chafa # image-to-text converter for the terminal
         - ddrescue # data recovery tool
         - duf # disk usage/free viewer
         - du-dust # disk usage analyzer (bin: dust)
