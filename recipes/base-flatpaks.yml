@@ -69,7 +69,7 @@ modules:
 ## Tools
         - com.github.wwmm.easyeffects # Easy Effects
         - org.filezillaproject.Filezilla # FileZilla
-        - it.mijorus.gearlever # Gear Lever
+#        - it.mijorus.gearlever # Gear Lever
 #        - net.nokyan.Resources # System Monitor - Resources
         - io.missioncenter.MissionCenter # System Monitor - Mission Center
 #        - com.vscodium.codium # VS Codium
