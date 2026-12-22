@@ -38,6 +38,7 @@ modules:
         - gcc
         - gcc-c++ # C++ support for GCC (g++); needed to compile node-pty for Hermes desktop
         - golang
+        - rustup # Rust toolchain installer
 # Printing and Scanning
         - libcupsfilters # For Canon LBP2900 printer
         - simple-scan # Scanner
